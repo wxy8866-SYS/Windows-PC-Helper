@@ -6,6 +6,12 @@
 > 适用系统：Windows 10 / 11（64 位）  
 > 程序文件：`电脑小助手.exe`（约 13 MB）
 
+## 直接下载
+
+[下载 电脑小助手.exe（v1.0）](https://gitee.com/wxy_05WXY/windows-pc-helper/raw/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
+
+> 说明：Gitee 对超过 10 MB 的文件限制匿名访问。如果点击后提示 `large file require login for access`，请先登录 Gitee 再点击该链接，即可直接下载。
+
 ---
 
 ## 它能做什么
