@@ -8,9 +8,11 @@
 
 ## 直接下载
 
-[下载 电脑小助手.exe（v1.4）](https://gitee.com/wxy_05WXY/windows-pc-helper/raw/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
+[下载 电脑小助手.exe（v1.4，GitHub 直链）](https://raw.githubusercontent.com/wxy8866-SYS/Windows-PC-Helper/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
 
-> 说明：Gitee 对超过 10 MB 的文件限制匿名访问。如果点击后提示 `large file require login for access`，请先登录 Gitee 再点击该链接，即可直接下载。
+备用：[Gitee 下载](https://gitee.com/wxy_05WXY/windows-pc-helper/raw/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
+
+> 说明：GitHub 链接可匿名直接下载；Gitee 对超过 10 MB 的文件限制匿名访问，若提示 `large file require login for access`，请先登录 Gitee。
 
 ---
 
@@ -82,6 +84,7 @@
 | `电脑小助手.exe` | 主程序，单文件绿色版 |
 | `README.md` | 本说明文件 |
 | `SHA256.txt` | 程序文件校验值 |
+| `version.json` | 最新版本信息，供程序内「检查更新」读取 |
 
 ---
 
