@@ -94,7 +94,8 @@ A small Windows utility for cleaning up your PC, recovering desktop icons, unins
 
 | 文件 | 说明 |
 |---|---|
-| `电脑小助手.exe` | 主程序，单文件绿色版 |
+| `电脑小助手.exe` | 中文版主程序，单文件绿色版 |
+| `PC Helper.exe` | 英文版主程序，单文件绿色版 |
 | `README.md` | 本说明文件（中英双语） |
 | `SHA256.txt` | 程序文件校验值 |
 | `version.json` | 最新版本信息，供程序内「检查更新」读取 |
@@ -141,9 +142,11 @@ A small Windows utility for cleaning up your PC, recovering desktop icons, unins
 
 ### Download
 
-[Download 电脑小助手.exe (v1.4, GitHub direct link)](https://raw.githubusercontent.com/wxy8866-SYS/Windows-PC-Helper/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
+[Download PC Helper.exe (English UI, v1.4, GitHub direct link)](https://raw.githubusercontent.com/wxy8866-SYS/Windows-PC-Helper/main/PC%20Helper.exe)
 
-Alternative: [Gitee download](https://gitee.com/wxy_05WXY/windows-pc-helper/raw/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
+Alternative: [Chinese version (电脑小助手.exe)](https://raw.githubusercontent.com/wxy8866-SYS/Windows-PC-Helper/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe) · [Gitee Chinese version](https://gitee.com/wxy_05WXY/windows-pc-helper/raw/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
+
+> This repository contains both language builds. Gitee hosts the Chinese build only.
 
 > The GitHub link works anonymously. Gitee blocks anonymous downloads for files larger than 10 MB; if you see `large file require login for access`, sign in to Gitee first.
 
@@ -220,7 +223,8 @@ This repository contains only the ready-to-run executable and documentation, not
 
 | File | Description |
 |---|---|
-| `电脑小助手.exe` | Main executable, single-file portable app |
+| `电脑小助手.exe` | Chinese build, single-file portable app |
+| `PC Helper.exe` | English build, single-file portable app |
 | `README.md` | This bilingual readme |
 | `SHA256.txt` | SHA256 checksum of the executable |
 | `version.json` | Latest version metadata for the in-app update check |
