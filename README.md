@@ -4,7 +4,7 @@
 
 A small Windows utility for cleaning up your PC, recovering desktop icons, uninstalling apps, and managing startup items. No Python or extra dependencies needed — just run the executable.
 
-> Current version: **v1.4**  
+> Current version: **v1.5**  
 > Supported OS: **Windows 10 / 11 (64-bit)**  
 > Executable: `电脑小助手.exe` (about 12 MB)
 
@@ -16,7 +16,7 @@ A small Windows utility for cleaning up your PC, recovering desktop icons, unins
 
 ### 直接下载
 
-[下载 电脑小助手.exe（v1.4，GitHub 直链）](https://raw.githubusercontent.com/wxy8866-SYS/Windows-PC-Helper/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
+[下载 电脑小助手.exe（v1.5，GitHub 直链）](https://raw.githubusercontent.com/wxy8866-SYS/Windows-PC-Helper/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
 
 备用：[Gitee 下载](https://gitee.com/wxy_05WXY/windows-pc-helper/raw/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
 
@@ -29,7 +29,7 @@ A small Windows utility for cleaning up your PC, recovering desktop icons, unins
 #### 总览 / 一键体检
 - 打开程序先看总览：已装应用、桌面图标缺失、可清理空间、开机自启动四项概况
 - 点「一键体检」一次完成应用、缓存、自启动项扫描，再决定处理什么
-- 左侧导航直达桌面图标、深度卸载、磁盘清理、开机自启四个功能页
+- 左侧导航直达桌面图标、深度卸载、磁盘清理、开机自启、卸载残留五个功能页
 - 「关于本工具」面板可检查更新、打开操作日志和项目主页
 
 #### ① 桌面图标 / 已装应用
@@ -41,11 +41,20 @@ A small Windows utility for cleaning up your PC, recovering desktop icons, unins
 - 也可以直接把选中的应用送到「深度卸载」页处理
 
 #### ② 深度卸载
-- 调用软件自带的卸载程序完成卸载
-- 卸载后扫描残留的安装文件夹、`AppData` / `ProgramData` 目录以及注册表项
+- 扫描全部程序：注册表卸载项、微软商店应用与无卸载登记的绿色软件
+- 调用软件自带的卸载程序完成卸载，结束后**自动扫描残留**并记账
+- 常规扫描残留的安装文件夹、`AppData` / `ProgramData` 目录以及注册表项
+- 深度扫描额外覆盖日志 / 缓存、快捷方式、注册表启动项与卸载登记残留
 - 逐项勾选后清理；文件先进回收站，注册表项删除前会自动导出 JSON 备份
+- 顽固残留可选「强制删除」：二次警告并确认后永久删除，系统关键路径一律拒绝
 - 支持微软商店应用入口；商店应用会在 Windows 设置页中完成卸载
 - 支持一键打开残留文件所在位置
+
+#### ⑤ 卸载残留
+- 扫描以前卸载的软件留下的文件、日志与注册表项
+- 依据本工具记录的卸载历史，另加智能扫描：常见安装目录中的孤立文件夹与失效快捷方式
+- 卸载历史可查看、删除单条或清空；扫描结果逐项确认后再清理
+- 扫描过程只读，不会自动删除任何内容
 
 #### ③ 磁盘清理
 - 扫描用户临时文件、Windows 临时文件、Edge / Chrome / Firefox 缓存、错误报告、缩略图缓存、Windows 更新缓存等
@@ -104,6 +113,13 @@ A small Windows utility for cleaning up your PC, recovering desktop icons, unins
 
 ### 更新记录
 
+#### v1.5
+- 应用扫描覆盖注册表、微软商店与无卸载登记的绿色软件目录
+- 卸载完成后自动深度扫描残留，并把卸载记录写入历史
+- 深度扫描新增日志 / 缓存、快捷方式、注册表启动项与卸载登记残留
+- 新增「强制删除」：二次警告与确认后永久删除顽固残留，系统关键路径拒绝操作
+- 新增「卸载残留」页签：按卸载历史与智能扫描查找以前卸载软件的遗留内容
+
 #### v1.4
 - 新增「检查更新」：手动从 Gitee 仓库读取最新版本，发现新版本时提示并打开项目主页
 - 加入 version.json 版本描述文件，更新检查更稳定
@@ -142,7 +158,7 @@ A small Windows utility for cleaning up your PC, recovering desktop icons, unins
 
 ### Download
 
-[Download PC Helper.exe (English UI, v1.4, GitHub direct link)](https://raw.githubusercontent.com/wxy8866-SYS/Windows-PC-Helper/main/PC%20Helper.exe)
+[Download PC Helper.exe (English UI, v1.5, GitHub direct link)](https://raw.githubusercontent.com/wxy8866-SYS/Windows-PC-Helper/main/PC%20Helper.exe)
 
 Alternative: [Chinese version (电脑小助手.exe)](https://raw.githubusercontent.com/wxy8866-SYS/Windows-PC-Helper/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe) · [Gitee Chinese version](https://gitee.com/wxy_05WXY/windows-pc-helper/raw/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
 
@@ -157,7 +173,7 @@ Alternative: [Chinese version (电脑小助手.exe)](https://raw.githubuserconte
 #### Overview / Quick Check
 - See four key metrics at a glance: installed apps, missing desktop icons, reclaimable space, and enabled startup items
 - Run one quick check to scan apps, caches, and startup items together
-- Left sidebar navigation for Desktop Icons, Deep Uninstall, Disk Cleanup, and Startup Manager
+- Left sidebar navigation for Desktop Icons, Deep Uninstall, Disk Cleanup, Startup Manager, and Uninstall Leftovers
 - The "About" panel provides Check for Updates, operation log, and project homepage shortcuts
 
 #### 1. Desktop Icons / Installed Apps
@@ -169,12 +185,21 @@ Alternative: [Chinese version (电脑小助手.exe)](https://raw.githubuserconte
 - Send selected apps directly to Deep Uninstall
 
 #### 2. Deep Uninstall
-- Launch the application's own official uninstaller first
-- Scan leftover install folders, `AppData` / `ProgramData` directories, and registry entries afterward
+- Scan all programs: registry uninstall entries, Microsoft Store apps, and portable apps without an uninstaller
+- Launch the application's own official uninstaller; leftovers are scanned automatically afterward and recorded in history
+- Scan leftover install folders, `AppData` / `ProgramData` directories, and registry entries
+- Deep scan additionally covers logs / caches, shortcuts, registry startup entries, and stale uninstall records
 - Review each leftover item, then clean selected files and registry entries
 - Files go to the Recycle Bin, and registry entries are exported to a JSON backup before deletion
+- Stubborn leftovers can be permanently deleted with Force Delete: two warnings and confirmations, and system-critical paths are always refused
 - Includes an entry point for Microsoft Store apps; actual uninstall happens in Windows Settings
 - Open the location of leftover files with one click
+
+#### 5. Uninstall Leftovers
+- Scan files, logs and registry entries left behind by software uninstalled in the past
+- Uses this tool's uninstall history plus a heuristic scan for orphaned folders and broken shortcuts
+- View, remove individual records or clear the uninstall history; review each scan result before cleaning
+- Scanning is read-only and never deletes anything automatically
 
 #### 3. Disk Cleanup
 - Scan user temp files, Windows temp files, Edge / Chrome / Firefox caches, error reports, thumbnail caches, and Windows Update cache
@@ -232,6 +257,13 @@ This repository contains only the ready-to-run executable and documentation, not
 ---
 
 ### Changelog
+
+#### v1.5
+- App scan now covers registry entries, Microsoft Store apps and portable apps without an uninstaller
+- Leftovers are scanned automatically after uninstall, and each uninstall is recorded in history
+- Deep scan adds logs / caches, shortcuts, registry startup entries and stale uninstall records
+- Added Force Delete: permanent removal after two warnings and confirmations, with system-critical paths refused
+- Added Uninstall Leftovers tab: finds leftovers of previously uninstalled software via history and heuristic scan
 
 #### v1.4
 - Added Check for Updates: reads the latest version from the Gitee repository and opens the project homepage when a newer version is found
