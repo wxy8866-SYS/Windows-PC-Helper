@@ -4,7 +4,7 @@
 
 A small Windows utility for cleaning up your PC, recovering desktop icons, uninstalling apps, and managing startup items. No Python or extra dependencies needed — just run the executable.
 
-> Current version: **v1.5**  
+> Current version: **v1.5.1**  
 > Supported OS: **Windows 10 / 11 (64-bit)**  
 > Executable: `电脑小助手.exe` (about 12 MB)
 
@@ -16,7 +16,7 @@ A small Windows utility for cleaning up your PC, recovering desktop icons, unins
 
 ### 直接下载
 
-[下载 电脑小助手.exe（v1.5，GitHub 直链）](https://raw.githubusercontent.com/wxy8866-SYS/Windows-PC-Helper/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
+[下载 电脑小助手.exe（v1.5.1，GitHub 直链）](https://raw.githubusercontent.com/wxy8866-SYS/Windows-PC-Helper/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
 
 备用：[Gitee 下载](https://gitee.com/wxy_05WXY/windows-pc-helper/raw/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
 
@@ -113,6 +113,11 @@ A small Windows utility for cleaning up your PC, recovering desktop icons, unins
 
 ### 更新记录
 
+#### v1.5.1
+- 修复扫描历史卸载残留时可能弹出 WinError 206（文件名或扩展名太长）的问题
+- 历史残留扫描改为只列有明确证据的项目：卸载历史、失效卸载登记、指向已删除程序的快捷方式
+- 不再把正常软件目录、系统目录和临时目录误报为卸载残留
+
 #### v1.5
 - 应用扫描覆盖注册表、微软商店与无卸载登记的绿色软件目录
 - 卸载完成后自动深度扫描残留，并把卸载记录写入历史
@@ -158,7 +163,7 @@ A small Windows utility for cleaning up your PC, recovering desktop icons, unins
 
 ### Download
 
-[Download PC Helper.exe (English UI, v1.5, GitHub direct link)](https://raw.githubusercontent.com/wxy8866-SYS/Windows-PC-Helper/main/PC%20Helper.exe)
+[Download PC Helper.exe (English UI, v1.5.1, GitHub direct link)](https://raw.githubusercontent.com/wxy8866-SYS/Windows-PC-Helper/main/PC%20Helper.exe)
 
 Alternative: [Chinese version (电脑小助手.exe)](https://raw.githubusercontent.com/wxy8866-SYS/Windows-PC-Helper/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe) · [Gitee Chinese version](https://gitee.com/wxy_05WXY/windows-pc-helper/raw/main/%E7%94%B5%E8%84%91%E5%B0%8F%E5%8A%A9%E6%89%8B.exe)
 

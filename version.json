@@ -1,5 +1,5 @@
 {
-  "version": "1.5",
+  "version": "1.5.1",
   "url": "https://gitee.com/wxy_05WXY/windows-pc-helper",
-  "notes": "卸载后自动扫描残留、深度扫描日志与快捷方式、强制删除顽固残留、新增历史卸载残留扫描"
+  "notes": "修复历史残留扫描的 WinError 206 崩溃；扫描结果改为只列有证据的残留，不再误报正常软件目录"
 }
